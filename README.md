@@ -138,10 +138,6 @@ O projeto segue a convenção de commits semânticos:
 - `test:` - Adição ou correção de testes
 - `improve:` - Melhorias gerais
 
-## 📄 Licença
-
-Este projeto está sob licença MIT. Veja o arquivo [LICENSE](LICENSE) para mais detalhes.
-
 ---
 
 **Desenvolvido com ❤️ em Java**
