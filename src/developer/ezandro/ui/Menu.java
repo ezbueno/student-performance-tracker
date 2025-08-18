@@ -39,7 +39,7 @@ public class Menu {
                     this.display.exitProgram();
                     break;
                 } else if (choice != -1) {
-                    chosenOption(choice);
+                    this.chosenOption(choice);
                 }
 
             } catch (NumberFormatException _) {
